@@ -1,6 +1,6 @@
 # Miguel Kirchheim
 
-Analista de dados, BI e financeiro. Moro em Medianeira (PR) e procuro trabalho remoto.
+Analista de dados, BI e financeiro.
 
 Sou formado em Ciências Contábeis. Meu trabalho é pegar informação espalhada em planilhas e sistemas, conferir se os números batem e automatizar o que era feito à mão.
 
