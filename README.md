@@ -1,8 +1,8 @@
 # Miguel Kirchheim
 
-Analista de dados, BI e financeiro.
+Analista de dados, BI e financeiro. Moro em Medianeira (PR) e procuro trabalho remoto.
 
-Sou formado em Ciências Contábeis e fiz MBA em Data Science and Analytics (USP/Esalq). Meu trabalho é pegar informação espalhada em planilhas e sistemas, conferir se os números batem e automatizar o que era feito à mão.
+Sou formado em Ciências Contábeis. Meu trabalho é pegar informação espalhada em planilhas e sistemas, conferir se os números batem e automatizar o que era feito à mão.
 
 ## Experiência
 
@@ -24,4 +24,4 @@ Sou formado em Ciências Contábeis e fiz MBA em Data Science and Analytics (USP
 
 ---
 
-**English:** Data, BI and finance analyst based in southern Brazil, open to remote work and fluent in English. Accounting degree plus an MBA in Data Science and Analytics. I reconcile data from scattered spreadsheets and systems, and automate the manual work behind it. SQL, Python, BigQuery, Airflow, Power BI.
+**English:** Data, BI and finance analyst based in southern Brazil, open to remote work and fluent in English. Degree in Accounting. I reconcile data from scattered spreadsheets and systems, and automate the manual work behind it. SQL, Python, BigQuery, Airflow, Power BI.
